@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+  </head>
+  <body
+    class="bg-neutral-50 min-h-screen w-full flex flex-col md:flex-row px-6 py-6 md:px-50 md:py-10 gap-10 md:gap-20"
+  >
+    <div
+      class="md:hidden flex justify-between items-center w-full border-b border-black pb-4"
+    >
+      <h2 class="text-xl font-bold tracking-tighter">POOLSIDE</h2>
+      <button id="burger-btn" class="text-3xl">☰</button>
+    </div>
+
+    <aside
+      id="side-nav"
+      class="hidden md:block fixed md:relative inset-0 z-50 bg-neutral-50 w-full md:w-[15%] p-10 md:p-0 transition-all"
+    >
+      <button id="close-btn" class="md:hidden absolute top-6 right-6 text-3xl">
+        ✕
+      </button>
+
+      <nav class="flex flex-col gap-6 md:gap-4 mt-10 md:mt-0">
+        <h2
+          class="text-lg font-bold md:font-medium hover:text-indigo-600 cursor-pointer"
+        >
+          POOLSIDE
+        </h2>
+        <h2 class="text-lg font-medium hover:text-indigo-600 cursor-pointer">
+          MODELS
+        </h2>
+        <h2 class="text-lg font-medium hover:text-indigo-600 cursor-pointer">
+          PRODUCTS
+        </h2>
+        <h2 class="text-lg font-medium hover:text-indigo-600 cursor-pointer">
+          ENTERPRISE
+        </h2>
+        <h2 class="text-lg font-medium hover:text-indigo-600 cursor-pointer">
+          GOVERNMENT
+        </h2>
+        <h2 class="text-lg font-medium hover:text-indigo-600 cursor-pointer">
+          CAREERS
+        </h2>
+        <h2 class="text-lg font-medium hover:text-indigo-600 cursor-pointer">
+          BLOG
+        </h2>
+      </nav>
+    </aside>
+
+    <main class="w-full md:w-[85%]">
+      <img src="image.png" alt="Hero" class="w-full h-auto rounded-lg" />
+
+      <div class="mt-10 md:mt-20 flex flex-col lg:flex-row gap-10">
+        <div class="flex flex-col justify-between gap-6">
+          <h2 class="text-3xl md:text-4xl font-light">
+            We build foundation models
+            <span class="text-gray-400">to transform how work gets done.</span>
+          </h2>
+          <p class="text-gray-700 leading-relaxed max-w-2xl">
+            We are a frontier lab focused on building the most capable
+            Foundation Models, agents and enterprise systems to deploy them. Our
+            mission is for artificial general intelligence to drive abundance
+            for humanity.
+          </p>
+        </div>
+        <img
+          src="image copy.png"
+          alt=""
+          class="w-full lg:w-auto h-auto lg:h-140 object-cover rounded-xl"
+        />
+      </div>
+
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 mt-20 border-t border-l border-black"
+      >
+        <div class="border-r border-b border-black p-8 md:p-10">
+          <h2 class="text-2xl">
+            Foundational AI,
+            <span class="text-gray-500"
+              >built and battle-hardened for enterprise.</span
+            >
+          </h2>
+        </div>
+        <div class="border-r border-b border-black p-8 flex flex-col gap-6">
+          <div class="flex justify-center">
+            <img src="image copy 2.png" class="h-40" />
+          </div>
+          <h2 class="text-xl font-bold">Agents and Orchestration</h2>
+          <p class="text-gray-500">
+            Systems that plan, use tools and execute in sandboxed environments.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      const burgerBtn = document.getElementById("burger-btn");
+      const closeBtn = document.getElementById("close-btn");
+      const nav = document.getElementById("side-nav");
+
+      burgerBtn.onclick = () => {
+        nav.classList.remove("hidden");
+        document.body.style.overflow = "hidden"; // замок на скролл
+      };
+
+      closeBtn.onclick = () => {
+        nav.classList.add("hidden");
+        document.body.style.overflow = "auto"; // разблокировать
+      };
+    </script>
+  </body>
+</html>
